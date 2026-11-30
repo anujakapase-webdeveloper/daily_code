@@ -242,7 +242,7 @@ class food():
     def cal_bill(self):
         pass
 
-
+#food order system
 class pizza_order(food):
     def __init__(self, price, quantity,crust_type):
         super().__init__(price, quantity)
@@ -277,10 +277,37 @@ burger=burger(50,2,meal_cambo=True)
 pizza.dis_bill()
 burger.dis_bill()
         
-        
-        
 
 
+
+
+
+
+
+#duck typing
+class dog():
+    def sound(self):
+        print("dog is barking")
+class cat():
+    def sound(self):
+        print("cat is make sound like meow meow")
+class cow ():
+    def sound(self):
+        print("cow moos")
+
+        
+
+def sound(animal):
+ animal.sound()
+d=dog()
+c=cat()
+c1=cow()   
+sound(d)
+sound(c)
+sound(c1)
+
+
+    
         
 
 
