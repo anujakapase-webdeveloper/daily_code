@@ -69,3 +69,8 @@ def studinfo(name,age,city,gender="female"):
     print("city-->",city)
     print("gender-->",gender)
 studinfo(age=23,name="gayatri",city="pune")
+
+#def 
+def info(name,age):
+    print(name,age)
+info("anuja",22)    

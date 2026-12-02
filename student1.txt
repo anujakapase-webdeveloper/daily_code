@@ -1,0 +1,4 @@
+student Id-->5
+student name-->Anuja
+student course-->python
+student fees-->23000

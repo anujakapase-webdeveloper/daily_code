@@ -310,3 +310,128 @@ b=1
 for i in range(10):
      print(a)
      a,b=b,a+b
+
+
+#encapsulation
+class bank():
+     def details(self,name,balance):
+          self.name=name
+          self.__balance=balance
+     
+     def get_blance(self):
+          return self.__balance
+     def set_balance(self,amount):
+          if amount>0:
+               self.__balance+=amount
+          else:
+               print("invalid amount")
+     def display(self):
+               print("name-->",self.name) 
+               print("balance-->",self.__balance)          
+bank=bank()
+bank.details("anuja",500000)
+print(bank.get_blance())
+bank.set_balance(5000)
+print("total balance",bank.get_blance())
+
+#inheritance
+class parent:
+     def color(self):
+          print("father color is black")
+class child(parent):
+     def height(self):
+          print("child's height is 5 fits") 
+c=child()
+c.color()
+c.height() 
+
+#polymorphism
+#method overriding
+class Animal():
+     def sound(self):
+          print("animal make sound")
+class cat(Animal):
+     def sound(self):
+          super().sound()
+          print("meow meow")
+c=cat()
+c.sound()    
+
+#rev
+s="python"
+rev=""
+for i in s:
+     rev=i+rev
+print(rev)
+
+s=12345
+rev=0 
+for i in range(len(str(s))):
+     digit=s%10
+     rev=rev*10+digit
+     s=s//10
+print(rev)
+
+
+s='madam'
+if s==s[::-1]:
+     print("palindrome")
+
+s=121
+if str(s)==str(s)[::-1]:
+     print("palindrom")
+
+
+#prime
+n=12
+count=0
+if i in range(n,n+1):
+     count+=1
+if count==2:
+     print("prime")
+else:
+     print("not a prime")           
+
+#fibonacci
+a=0
+b=1
+for i in range(7):
+     print(a)
+     a,b=b,a+b
+
+
+#largest number
+a=24
+b=14
+c=30
+if a>b and a>c:
+     print(a)
+elif b>c:
+     print(b)
+else:
+     print(c)
+
+#rev number
+n=54321
+rev=0
+for i in range(len(str(n))):
+     digit=n%10
+     rev=rev*10+digit
+     n=n//10
+print(rev)   
+
+name="anuja"
+rev=""
+for i in name:
+     rev=i+rev
+print(rev)     
+
+
+#count vowels
+s="python programming"
+count=0
+for i in s:
+     if i in "aeoui":
+          count+=1
+print(count)          
+               
