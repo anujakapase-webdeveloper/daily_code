@@ -155,5 +155,21 @@ for i in tup:
         count+=1
 print(count)        
 
+#find common numbers from list using set
+list1=[1,2,3,4]
+list2=[1,6,7,3]
+common= set(list1) & set(list2)
+print(common)
 
-
+#Armstrong number
+num=132
+temp=num
+total=0
+while temp>0:
+    digit=temp%10
+    total=total+digit**3
+    temp=temp//10
+if num==total:
+    print("armstrong")
+else:
+    print("not a armstrong")     
