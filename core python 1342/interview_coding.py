@@ -49,4 +49,111 @@ for i in list1:
     if i<0:
         nagative.append(i)
 print("positive:",positive)
-print("negative:",nagative)            
+print("negative:",nagative)    
+
+#prime 
+num=2
+count=0
+for i in range(1,num+1):
+    if num%i==0:
+       count+=1
+if count==2:
+    print("prime") 
+else:
+    print("not a prime")     
+
+#largest number
+a=10
+b=20
+c=15
+if a>b and a>c:
+    print("a is largest ")
+elif b>c:
+    print("b is greater")  
+else:
+    print("c is greater")   
+
+#palindrome
+num=1221
+temp=num
+rev=0
+while temp>0:
+    digit=temp%10
+    rev=rev*10+digit 
+    temp=temp//10
+if num==rev:
+    print("palindrome")
+else:
+    print("not a polindrome")   
+
+#fibonacci
+a=0
+b=1
+for i in range(5):
+    print(a)
+    a,b=b,a+b   
+
+#find largest number in a list
+list=[12,54,36,74,24]
+largest=list[0]
+for i in list:
+    if i>largest:
+        largest=i
+print(largest)   
+
+#remove duplicate
+list=[10,20,30,20,10,40,50]
+lis=[]
+for i in list:
+    if i not in lis:
+        lis.append(i)
+print(lis)     
+
+#separate even and odd
+list=[1,2,3,4,5,6,7,8,9,0]
+even=[]
+odd=[]
+for i in list:
+    if i%2==0:
+        even.append(i)
+    else:
+        odd.append(i)
+print(even) 
+print(odd)    
+
+#find missing number
+list=[1,2,3,5,6,7,8,9]
+n=9
+missing_number=(n*(n+1)//2)-sum(list)
+print(missing_number)
+
+#find missing two numbers
+list=[1,2,5,6,7,8]
+n=8
+for i in range(1,n+1):
+    if i not in list:
+        print(i)
+
+#find largest and smallest from tuple
+tuple=(12,54,3,5,76,87)
+large=tuple[0]
+small=tuple[0]
+for i in tuple:
+    if i>large:
+        large=i
+    if i<small:
+        small=i           
+print(large)
+print(small)  
+
+#a number how many time appeare
+tup=(10,30,20,30,10,40,56,40)
+num=30
+count=0
+for i in tup:
+    if i==num:
+        count+=1
+print(count)        
+
+
+
