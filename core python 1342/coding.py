@@ -435,3 +435,60 @@ for i in s:
           count+=1
 print(count)          
                
+#prime
+num=4
+count=0
+for i in range(1,n+1):
+     if i%2==0:
+          count+=1
+if count==2:
+     print("prime")
+else:
+     print("not a prime number")
+
+#largest number
+a=10
+b=29
+c=54
+if a>b and a>c:
+     print("a is largest")     
+elif b>c:
+     print("b is largest")
+else:
+     print("c is largest")     
+
+
+#palindrome
+num=123325
+if str(num)==str(num)[::-1]:
+     print("palindrome")
+else:
+     print("not a palindrome")
+
+num=1232321  
+temp=num
+rev=0
+while temp>0:
+     digit=temp%10
+     rev=rev*10+digit
+     temp=temp//10
+if num==rev:
+     print("palindrome")
+else:
+     print("not a palindrome")
+
+#fibonacci
+a=0
+b=1
+for i in range(8):
+     print(a)
+     a,b=b,a+b    
+
+
+#largest number
+list=[32,54,23,65,54]
+largest=list[0]
+for i in list:
+     if i > largest:
+      largest=i    
+print(largest)      
