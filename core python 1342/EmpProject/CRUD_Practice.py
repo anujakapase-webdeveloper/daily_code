@@ -14,5 +14,18 @@ class customer_info:
     cur.execute("INSERT INTO customer (cus_id, product) VALUES (%s, %s)",(cid, product))
     self.con.commit()
     print("Data inserted successfully!")
+ '''def updatedata(self):
+   cur=self.con.cursor()
+   cid=int(input("enter cid:"))
+   product=input("enter new product:") 
+   cur.execute("update customer set product=%s where cus_id=%s",(product,cid))
+   self.con.commit()
+   print("data update successfully")  '''
+
+
 cus=customer_info()
-cus.insertdata()    
+cus.insertdata()   
+#cus.updatedata() 
+
+
+ 
